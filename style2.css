@@ -1209,14 +1209,14 @@ button[type="submit"]:hover {
     transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
-.view-work {
+/* .view-work {
     background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
     box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
-}
+} */
 
-.view-work:hover {
+/* .view-work:hover {
     box-shadow: 0 8px 25px rgba(52, 152, 219, 0.4);
-}
+} */
 
 /* Enhanced card hover effects */
 .skill-category, .project-card {
